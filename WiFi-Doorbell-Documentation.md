@@ -4,7 +4,7 @@
 
 [Setup with IFTTT](#Setup-with-IFTTT)
 
-[Setup with Home Assistant(#Setup-with-Home-Assistant)
+[Setup with Home Assistant](#Setup-with-Home-Assistant)
 
 
 ###  Install
