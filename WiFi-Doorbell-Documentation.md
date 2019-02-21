@@ -13,6 +13,7 @@
 
 2. See the wiring diagram below. The input (J1) does not have polarity and can be connected to the white or red wires from the doorbell wires.
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/wiring-diagram.png)
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/wiring-diagram-2.png)
 
 ###  Configure
 
@@ -26,7 +27,7 @@
 4. Tap on Configure Device button
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/ConfigureDevice.png)
 
-5. Tap on your local WiFi network name in the list and end your WiFi password. Enter other settings and click save.
+5. Tap on your local WiFi network name in the list and enter your WiFi password. Enter other settings and click save.
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/Settings.png)
 
 ###  Setup with IFTTT
