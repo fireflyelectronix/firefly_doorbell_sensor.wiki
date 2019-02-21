@@ -37,16 +37,16 @@
 2. Click on the New Applet button and click on +this
 
 3. Search for the Webhooks service
-   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/choose-service.png)
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/choose-service.PNG)
 
 4. Name the event doorbell
-   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/event-name.png)
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/event-name.PNG)
 
 5. Search and choose the action service Notifications. Choose Rich Notifications
-   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/action-service.png)
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/action-service.PNG)
 
 6. Fill in the action fields as shown below and click create action. The image URL field can display an image from your front camera. The example shown is using a FOSCAM camera.
-   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/action-fields.png)
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/action-fields.PNG)
 
 7. Find your IFTTT Key for your account. This should be located here. https://ifttt.com/services/maker_webhooks/settings Copy your key and paste it into the IFTTT Key field on the WiFi Doorbell configuration page.
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/copy-ifttt-key.png)
