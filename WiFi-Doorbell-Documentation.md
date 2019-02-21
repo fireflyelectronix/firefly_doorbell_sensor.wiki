@@ -9,9 +9,10 @@
 
 ###  Install
 
-1. Mount the WiFi Doorbell next to your wired doorbell transformer. If the doorbell transformer is not accessible, the WiFi Doorbell can also be connected directly to the chime.
+1. Mount the WiFi Doorbell next to your wired doorbell transformer. If the doorbell transformer is not accessible, the WiFi Doorbell can also be wired directly to the chime.
 
 2. See the wiring diagram below. The input (J1) does not have polarity and can be connected to the white or red wires from the doorbell wires.
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/wiring-diagram.png)
 
 ###  Configure
 
