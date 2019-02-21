@@ -13,7 +13,7 @@
 directly to the chime. 
 
 2. See the wiring diagram below. The input (J1) does not have polarity and can be connected to the white or red wires from the doorbell wires. 
-[doorbell wiring diagram]
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/DB100-Render.png)
 
 ###  Configure
 
