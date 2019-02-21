@@ -21,9 +21,9 @@ directly to the chime.
 2. Connect the WiFi Doorbell’s WiFi access point named Firefly-xxxxxx
 3. The configuration portal will automatically pop-up. You can also scan the QR code on the bottom of the device which will bring you to http://192.168.244.1
 4. Tap on Configure Device button
-   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/IMG-0759.JPG)
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/ConfigureDevice.png)
 5. Tap on your local WiFi network name in the list and end your WiFi password. 
-   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/IMG-0758.JPG)
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/Settings.png)
 
 ###  Setup with IFTTT
 
