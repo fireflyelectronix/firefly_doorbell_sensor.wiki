@@ -52,3 +52,29 @@
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/copy-ifttt-key.png)
 
 ###  Setup with Home Assistant
+
+Home Assistant is a great open source home automation hub. If you do not have Home Assistant already setup, follow these links to get setup.
+
+The best setup is to run on a Raspberry Pi. We like to run the Hass.io version which is great for beginners.
+
+1. Install Home Assistant. https://www.home-assistant.io/hassio/
+
+2. Install and setup the Mosquitto MQTT Broker on your Home Assistant Hub. https://www.home-assistant.io/addons/mosquitto/
+
+If you want to learn more about Home Assistant, there are some great channels on YouTube dedicated to Home Assistant setup and configuration. We have learned a lot from these channels.
+
+BRUH Automation - https://www.youtube.com/channel/UCLecVrux63S6aYiErxdiy4w
+DrZzs - https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng
+
+3. (Optional) Setup a camera to use with your notification. Depending on your camera, please see these instructions. https://www.home-assistant.io/components/camera/
+
+Home Assistant supports many different camera makes. Find yours on their webpage to follow the instructions specifically for your camera.
+
+4. Add the automation to Home Assistant. Click on Configuration on the left sidebar. Click on the + in lower right to add a new automation.
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/HA-config-automate.PNG)
+
+5. Add a Trigger. Select MQTT for Trigger type. The topic that you enter must match the topic you added in the WiFi Doorbell configuration portal. Use something simple like ha/doorbell/notify
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/mqtt-trigger.png)
+
+6. Add an Action. In this example we are calling the notify.ios Service. You can call other services to create some cool automations such as blinking your lights.
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/mqtt-action.png)
