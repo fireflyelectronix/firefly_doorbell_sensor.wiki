@@ -71,7 +71,7 @@ DrZzs - https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng
 Home Assistant supports many different camera makes. Find yours on their webpage to follow the instructions specifically for your camera.
 
 4. Add the automation to Home Assistant. Click on Configuration on the left sidebar. Click on the + in lower right to add a new automation.
-   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/HA-config-automate.PNG)
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/HA-config-automate.png)
 
 5. Add a Trigger. Select MQTT for Trigger type. The topic that you enter must match the topic you added in the WiFi Doorbell configuration portal. Use something simple like ha/doorbell/notify
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/mqtt-trigger.png)
