@@ -50,6 +50,7 @@
 
 7. Find your IFTTT Key for your account. This should be located here. https://ifttt.com/services/maker_webhooks/settings Copy your key and paste it into the IFTTT Key field on the WiFi Doorbell configuration page.
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/copy-ifttt-key.png)
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/ifttt-screenshot-crop.png)
 
 ###  Setup with Home Assistant
 
@@ -64,6 +65,7 @@ The best setup is to run on a Raspberry Pi. We like to run the Hass.io version w
 If you want to learn more about Home Assistant, there are some great channels on YouTube dedicated to Home Assistant setup and configuration. We have learned a lot from these channels.
 
 BRUH Automation - https://www.youtube.com/channel/UCLecVrux63S6aYiErxdiy4w
+
 DrZzs - https://www.youtube.com/channel/UC7G4tLa4Kt6A9e3hJ-HO8ng
 
 3. (Optional) Setup a camera to use with your notification. Depending on your camera, please see these instructions. https://www.home-assistant.io/components/camera/
