@@ -45,7 +45,7 @@
 5. Search and choose the action service Notifications. Choose Rich Notifications
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/action-service.PNG)
 
-6. Fill in the action fields as shown below and click create action. The image URL field can display an image from your front camera. The example shown is using a FOSCAM camera. The WiFi Doorbell also passes the battery voltage to IFTTT in a JSON document. You can add 'value1' to your IFTTT notification message. 
+6. Fill in the action fields as shown below and click create action. The image URL field can display an image from your front camera. The example shown is using a FOSCAM camera. The WiFi Doorbell also passes the battery voltage to IFTTT in a JSON document. You can add 'value1' to your IFTTT notification message by clicking on Add Ingredient. 
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/action-fields.PNG)
 
 7. Find your IFTTT Key for your account. This should be located here. https://ifttt.com/services/maker_webhooks/settings Copy your key and paste it into the IFTTT Key field on the WiFi Doorbell configuration page.
