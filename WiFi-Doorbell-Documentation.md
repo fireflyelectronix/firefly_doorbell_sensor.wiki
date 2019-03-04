@@ -45,7 +45,7 @@
 5. Search and choose the action service Notifications. Choose Rich Notifications
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/action-service.PNG)
 
-6. Fill in the action fields as shown below and click create action. The image URL field can display an image from your front camera. The example shown is using a FOSCAM camera.
+6. Fill in the action fields as shown below and click create action. The image URL field can display an image from your front camera. The example shown is using a FOSCAM camera. The WiFi Doorbell also passes the battery voltage to IFTTT in a JSON document. You can add 'value1' to your IFTTT notification message. 
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/action-fields.PNG)
 
 7. Find your IFTTT Key for your account. This should be located here. https://ifttt.com/services/maker_webhooks/settings Copy your key and paste it into the IFTTT Key field on the WiFi Doorbell configuration page.
@@ -80,3 +80,14 @@ Home Assistant supports many different camera makes. Find yours on their webpage
 
 6. Add an Action. In this example we are calling the notify.ios Service. You can call other services to create some cool automations such as blinking your lights.
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/mqtt-action.png)
+
+7. Optional: Add an MQTT Sensor to Home Assistant. 
+
+The WiFi Doorbell sends the battery voltage each time the doorbell is pressed. This is sent in a JSON document as 'batt'. Add this to the configuration.yaml file
+
+sensor:
+  - platform: mqtt
+    state_topic: "ha/doorbell/notify"
+    value_template: '{{value_json.batt}}'
+    unit_of_measurement: "Volts"
+    name: "WiFi Doorbell"
