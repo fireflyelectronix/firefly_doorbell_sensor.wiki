@@ -17,17 +17,20 @@
 
 ###  Configure
 
-1. Within 10 seconds after installing the battery, press and hold the pushbutton (SW1) until the blue led starts to blink.
+1. Remove the top cover of the enclosure by squeezing the top and bottom. The top cover snaps on with no fasteners. 
+   ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/remove-cover.png)
+
+2. Within 10 seconds after installing the battery, press and hold the pushbutton (SW1) until the blue led starts to blink.
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/button-press.png)
 
-2. Connect to the WiFi Doorbell’s WiFi access point named Firefly-xxxxxx
+3. Connect to the WiFi Doorbell’s WiFi access point named Firefly-xxxxxx
 
-3. The configuration portal will automatically pop-up. You can also scan the QR code on the bottom of the device which will bring you to http://192.168.244.1
+4. The configuration portal will automatically pop-up. You can also scan the QR code on the bottom of the device which will bring you to http://192.168.244.1
 
-4. Tap on Configure Device button
+5. Tap on Configure Device button
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/ConfigureDevice.png)
 
-5. Tap on your local WiFi network name in the list and enter your WiFi password. Enter other settings and click save.
+6. Tap on your local WiFi network name in the list and enter your WiFi password. Enter other settings and click save.
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/Settings.png)
 
 ###  Setup with IFTTT
