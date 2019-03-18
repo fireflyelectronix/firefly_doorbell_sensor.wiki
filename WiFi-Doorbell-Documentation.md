@@ -17,6 +17,10 @@
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/wiring-diagram.png)
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/wiring-diagram-2.png)
 
+Technical Note | Description
+---------------|--------------
+Lighted Doorbell Switch | This only applies if you have disconnected the chime in order to silence the chime. If you choose to disconnect chime, the doorbell switch must not have a bulb or other component installed. Remove the bulb and/or diode from the switch.
+
 ###  Configure
 
 1. Remove the top cover of the enclosure by squeezing the top and bottom. The top cover snaps on with no fasteners. 
@@ -103,4 +107,5 @@ sensor:
 
 Issue | Solution
 ------|---------
-
+WiFi Doorbell not sending MQTT or IFTTT | Measure the AC voltage at J1. If you are measuring voltage, the WiFi Doorbell may be stuck in reset. When there is AC voltage at J1, the WiFi Doorbell reset is being held low.
+Can't enter config portal when pressing SW1 | If you do not press SW1 within 10 seconds of installing the batter, the WiFi Doorbell has entered sleep mode. Remove the battery, re-install battery, press and hold SW1 within 10 seconds until the blue LED starts to blink.
