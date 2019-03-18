@@ -6,6 +6,8 @@
 
 [Setup with Home Assistant](#Setup-with-Home-Assistant)
 
+[Troubleshooting](#Troubleshooting)
+
 
 ###  Install
 
@@ -88,9 +90,17 @@ Home Assistant supports many different camera makes. Find yours on their webpage
 
 The WiFi Doorbell sends the battery voltage each time the doorbell is pressed. This is sent in a JSON document as 'batt'. Add this to the configuration.yaml file
 
+```
 sensor:
   - platform: mqtt
     state_topic: "ha/doorbell/notify"
     value_template: '{{value_json.batt}}'
     unit_of_measurement: "Volts"
     name: "WiFi Doorbell"
+```
+
+###   Troubleshooting
+
+Issue | Solution
+------|---------
+
