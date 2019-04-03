@@ -84,7 +84,7 @@ Home Assistant supports many different camera makes. Find yours on their webpage
 4. Add the automation to Home Assistant. Click on Configuration on the left sidebar. Click on the + in lower right to add a new automation.
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/HA-config-automate.png)
 
-5. Add a Trigger. Select MQTT for Trigger type. The topic that you enter must match the topic you added in the WiFi Doorbell configuration portal. Use something simple like ha/doorbell/notify
+5. Add a Trigger. Select MQTT for Trigger type. The topic that you enter must match the topic you added in the WiFi Doorbell configuration portal. The default topic is doorbellsensor/status
    ![](https://github.com/fireflyelectronix/wifidoorbell/blob/master/images/mqtt-trigger.png)
 
 6. Add an Action. In this example we are calling the notify.ios Service. You can call other services to create some cool automations such as blinking your lights.
@@ -92,12 +92,12 @@ Home Assistant supports many different camera makes. Find yours on their webpage
 
 7. Optional: Add an MQTT Sensor to Home Assistant. 
 
-The WiFi Doorbell sends the battery voltage each time the doorbell is pressed. This is sent in a JSON document as 'batt'. Add this to the configuration.yaml file
+The WiFi Doorbell sends the battery voltage each time the doorbell is pressed. This is sent in a JSON document as 'batt'. Add this to the configuration.yaml file. The battery voltage is sent as the main MQTT topic with "/battery" added at the end. 
 
 ```
 sensor:
   - platform: mqtt
-    state_topic: "ha/doorbell/notify"
+    state_topic: "doorbellsensor/status/battery"
     value_template: '{{value_json.batt}}'
     unit_of_measurement: "Volts"
     name: "WiFi Doorbell"
